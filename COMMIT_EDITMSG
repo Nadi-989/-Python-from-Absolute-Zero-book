@@ -1,0 +1,9 @@
+Add all code examples from Python from Absolute Zero
+
+191 example files organised one folder per chapter, plus solutions to
+every exercise in appendix-a/.
+
+Every file has been executed, not merely parsed. Files that fail by
+design (the book's traceback-reading examples) say so in their
+docstring, as do the interactive ones and the single example that needs
+the network.
