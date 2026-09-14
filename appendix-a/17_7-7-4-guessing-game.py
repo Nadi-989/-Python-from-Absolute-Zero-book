@@ -1,0 +1,21 @@
+"""Appendix A: Solutions to the Exercises
+7.7.4 Guessing game
+
+Example from "Python from Absolute Zero".
+"""
+
+from random import randint
+
+secret = randint(1, 100)
+attempts = 0
+
+while True:
+    guess = int(input("Your guess (1-100): "))
+    attempts += 1
+    if guess < secret:
+        print("  Higher!")
+    elif guess > secret:
+        print("  Lower!")
+    else:
+        print(f"Correct - in {attempts} attempts!")
+        break
