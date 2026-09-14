@@ -1,0 +1,21 @@
+# Contents
+
+- [`chapter01/`](chapter01/) — Chapter 1: Introduction — Why Python, and Why You Can Do This *(2 examples)*
+- [`chapter02/`](chapter02/) — Chapter 2: Setting Up Your Workshop *(1 examples)*
+- [`chapter03/`](chapter03/) — Chapter 3: First Programs — Output, Input, and the Rules of the Road *(7 examples)*
+- [`chapter04/`](chapter04/) — Chapter 4: Variables and Data Types — Teaching Programs to Remember *(14 examples)*
+- [`chapter05/`](chapter05/) — Chapter 5: Operators — The Verbs of Programming *(10 examples)*
+- [`chapter06/`](chapter06/) — Chapter 6: Making Decisions with if *(9 examples)*
+- [`chapter07/`](chapter07/) — Chapter 7: Loops — Making the Computer Do the Boring Part *(9 examples)*
+- [`chapter08/`](chapter08/) — Chapter 8: Functions — Building Your Own Commands *(9 examples)*
+- [`chapter09/`](chapter09/) — Chapter 9: Lists — One Name, Many Values *(10 examples)*
+- [`chapter10/`](chapter10/) — Chapter 10: Dictionaries — Data with Labels *(9 examples)*
+- [`chapter11/`](chapter11/) — Chapter 11: Strings in Depth — The Craft of Text *(9 examples)*
+- [`chapter12/`](chapter12/) — Chapter 12: Errors and Exceptions — Programming for the Real World *(8 examples)*
+- [`chapter13/`](chapter13/) — Chapter 13: Files — Programs That Remember *(9 examples)*
+- [`chapter14/`](chapter14/) — Chapter 14: Modules and pip — Standing on Shoulders *(9 examples)*
+- [`chapter15/`](chapter15/) — Chapter 15: Object-Oriented Programming — Modeling the World *(5 examples)*
+- [`chapter16/`](chapter16/) — Chapter 16: Pythonic Code — Writing Like a Native *(10 examples)*
+- [`chapter17/`](chapter17/) — Chapter 17: The Projects — Where Knowledge Becomes Skill *(5 examples)*
+- [`chapter18/`](chapter18/) — Chapter 18: The Road Ahead *(2 examples)*
+- [`appendix-a/`](appendix-a/) — Appendix A: Solutions to the Exercises *(54 examples)*

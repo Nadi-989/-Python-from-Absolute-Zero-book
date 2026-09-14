@@ -1,0 +1,32 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Files the examples create while you run them
+tasks.json
+contacts.json
+profile.json
+expenses.csv
+students.csv
+diary.txt
+activity.log
+notes.txt
+todo.txt
+log.txt
+highscore.txt
+config.txt
+data.txt
+
+# ...but these are shipped on purpose as sample input
+!chapter13/quotes.txt
+!appendix-a/grades.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
