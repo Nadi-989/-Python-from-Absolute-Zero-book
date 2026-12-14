@@ -4,7 +4,7 @@
 Example from "Python from Absolute Zero".
 """
 
-with open("quotes.txt", "r") as f:
+with open("quotes.txt", "r", encoding="utf-8") as f:
     content = f.read()
 
 print(content)

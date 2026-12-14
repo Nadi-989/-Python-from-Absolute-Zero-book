@@ -2,6 +2,8 @@
 7.4 break and continue: Fine Control
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 while True:

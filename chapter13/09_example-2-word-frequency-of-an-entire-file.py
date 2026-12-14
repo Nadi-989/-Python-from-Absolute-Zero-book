@@ -6,7 +6,7 @@ Example from "Python from Absolute Zero".
 
 def word_frequencies(filename, top=3):
     counts = {}
-    with open(filename) as f:
+    with open(filename, encoding="utf-8") as f:
         for line in f:
             for word in line.lower().split():
                 cleaned = word.strip(".,!?\"'()")

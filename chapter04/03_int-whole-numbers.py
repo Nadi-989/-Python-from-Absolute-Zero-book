@@ -6,4 +6,4 @@ Example from "Python from Absolute Zero".
 
 students = 32
 floor = -2
-population = 46_000_000   # underscores are ignored; they just help humans read
+population = 46_000_000   # underscores are ignored; they aid reading

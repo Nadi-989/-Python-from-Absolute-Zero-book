@@ -6,7 +6,7 @@ Example from "Python from Absolute Zero".
 
 def load_high_score():
     try:
-        with open("highscore.txt") as f:
+        with open("highscore.txt", encoding="utf-8") as f:
             return int(f.read())
     except FileNotFoundError:
         return 0        # first run ever - a perfectly normal situation

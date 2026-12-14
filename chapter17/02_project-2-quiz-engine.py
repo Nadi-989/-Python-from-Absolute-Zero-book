@@ -1,7 +1,9 @@
 """Chapter 17: The Projects — Where Knowledge Becomes Skill
-My Version
+Project 2: A Quiz Engine (Object-Oriented)
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 class Question:
@@ -45,7 +47,8 @@ class Quiz:
 
     def report(self):
         total = len(self.questions)
-        print(f"\nFinal score: {self.score}/{total} ({self.score/total:.0%})")
+        share = self.score / total
+        print(f"\nFinal score: {self.score}/{total} ({share:.0%})")
         if self.missed:
             print("Review these:")
             for q in self.missed:
@@ -54,7 +57,7 @@ class Quiz:
 
 questions = [
     Question("What does len('hello') return?", ["4", "5", "6"], 1),
-    Question("Which keyword creates a function?", ["func", "def", "make"], 1),
+    Question("Which keyword makes a function?", ["fun", "def", "make"], 1),
     Question("What is 10 // 3?", ["3", "3.33", "4"], 0),
 ]
 

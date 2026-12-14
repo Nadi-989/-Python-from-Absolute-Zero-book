@@ -2,6 +2,8 @@
 12.4 Catch Specifically, Not Greedily
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 try:

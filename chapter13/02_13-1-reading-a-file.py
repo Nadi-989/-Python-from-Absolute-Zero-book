@@ -4,6 +4,7 @@
 Example from "Python from Absolute Zero".
 """
 
-with open("quotes.txt") as f:      # "r" is the default mode
+# "r" is the default mode
+with open("quotes.txt", encoding="utf-8") as f:
     for number, line in enumerate(f, start=1):
         print(f"{number}: {line.strip()}")

@@ -2,22 +2,18 @@
 
 5 examples from this chapter.
 
-### My Version
+### Project 1: A To-Do Manager That Remembers
 
-- `01_my-version.py`
+- `01_project-1-to-do-manager.py`
+### Project 2: A Quiz Engine (Object-Oriented)
 
-### My Version
+- `02_project-2-quiz-engine.py`
+### Project 3: An Expense Tracker with Reports
 
-- `02_my-version.py`
-
-### My Version
-
-- `03_my-version.py`
-
+- `03_project-3-expense-tracker.py`
 ### Bonus 1: Rock, Paper, Scissors (Best of Five)
 
 - `04_bonus-1-rock-paper-scissors-best-of-five.py`
-
 ### Bonus 2: A Flashcard Study Tool
 
 - `05_bonus-2-a-flashcard-study-tool.py`

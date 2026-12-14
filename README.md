@@ -1,10 +1,13 @@
 # Python from Absolute Zero — Code Examples
 
 Every runnable code example from the book **Python from Absolute Zero — A Complete Guide
-with Worked Examples, Exercises, and Projects** by **Nadia Mahmood Hussien**,
-organised one folder per chapter.
+with Worked Examples, Exercises, and Projects** by **Methaq Talib Gaata**,
+**Nadia Mahmood Hussien** and **Ethar Abdul Wahhab Hachim**, organized one folder
+per chapter.
 
-191 Python files. Every one of them has been **executed**, not merely syntax-checked.
+194 Python files — 191 numbered examples plus three support modules (`helpers.py`,
+`storage.py`, `bmi.py`) that other examples import. Every one has been **executed**,
+not merely syntax-checked.
 
 ## Layout
 
@@ -25,8 +28,9 @@ chapter07/
   README.md
 ```
 
-Each file opens with a docstring naming its chapter and section, so a file is still
-self-explanatory once it leaves this repository.
+Each numbered example opens with a docstring naming its chapter and section, so a file
+is still self-explanatory once it leaves this repository. The three support modules open
+with a `# filename.py` comment instead, exactly as the book prints them.
 
 ## Running an example
 
@@ -34,13 +38,14 @@ Any recent Python 3 works; the book targets 3.10 or newer (the type-hint syntax 
 Chapter 16 needs 3.9+).
 
 ```bash
-git clone https://github.com/Nadi-989/PYTHON-from-Absolute-Zero-Book.git
-cd PYTHON-from-Absolute-Zero-Book/chapter03
+git clone https://github.com/Nadi-989/-Python-from-Absolute-Zero-book.git
+cd ./-Python-from-Absolute-Zero-book/chapter03
 python 01_3-1-hello-world-and-why-it-matters.py
 ```
 
 **Run each file from inside its own chapter folder.** Several examples read or write
-data files by bare name (`quotes.txt`, `tasks.json`, `expenses.csv`), so they expect
+data files by bare name (`quotes.txt` and `grades.csv` ship with the repo; `tasks.json`
+and `expenses.csv` are created as you run the examples), so they expect
 that folder to be the working directory.
 
 Three kinds of file need a word of warning, and each says so in its own docstring:
@@ -56,6 +61,11 @@ python -m pip install requests
 ```
 
 Everything else runs top to bottom with no setup at all.
+
+## The book
+
+The preface of *Python from Absolute Zero* points readers here, and every file in this
+repository is the same code printed in the book — corrected and re-verified against it.
 
 ## A note on how to use this
 

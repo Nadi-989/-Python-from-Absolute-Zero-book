@@ -7,7 +7,7 @@ Example from "Python from Absolute Zero".
 import csv
 
 scores = []
-with open("grades.csv", newline="") as f:
+with open("grades.csv", newline="", encoding="utf-8") as f:
     reader = csv.reader(f)
     next(reader)                      # skip the header row
     for name, subject, score in reader:

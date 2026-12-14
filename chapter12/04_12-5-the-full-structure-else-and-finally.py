@@ -5,7 +5,7 @@ Example from "Python from Absolute Zero".
 """
 
 try:
-    f = open("data.txt")
+    f = open("data.txt", encoding="utf-8")
 except FileNotFoundError:
     print("File missing - using defaults.")
 else:

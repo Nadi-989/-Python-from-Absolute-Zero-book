@@ -2,6 +2,8 @@
 16.8.5 Retrofit
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 def read_positive(prompt: str) -> float:

@@ -20,7 +20,8 @@ class Student:
         return sum(self.grades) / len(self.grades)
 
     def __str__(self):
-        return f"{self.name}: avg {self.average():.1f} from {len(self.grades)} grades"
+        n = len(self.grades)
+        return f"{self.name}: avg {self.average():.1f} from {n} grades"
 
 sara = Student("Sara")
 for g in [88, 95, 79]:

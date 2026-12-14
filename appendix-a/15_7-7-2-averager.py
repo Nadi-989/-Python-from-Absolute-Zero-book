@@ -2,6 +2,8 @@
 7.7.2 Averager
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 total = 0

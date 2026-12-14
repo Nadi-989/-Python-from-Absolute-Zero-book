@@ -14,4 +14,4 @@ def is_prime(n):
     return True                 # survived the whole loop - prime
 
 for number in [2, 9, 13, 20, 29]:
-    print(number, "prime?" , is_prime(number))
+    print(number, "prime?", is_prime(number))

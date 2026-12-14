@@ -2,6 +2,8 @@
 Bonus 2: A Flashcard Study Tool
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 import random

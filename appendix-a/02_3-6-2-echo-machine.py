@@ -2,6 +2,8 @@
 3.6.2 Echo machine
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 sentence = input("Say something: ")

@@ -7,11 +7,11 @@ Example from "Python from Absolute Zero".
 filename = "diary.txt"
 
 try:
-    with open(filename) as f:
+    with open(filename, encoding="utf-8") as f:
         text = f.read()
 except FileNotFoundError:
     print("No such file.")
 else:
     lines = text.splitlines()
     words = text.split()
-    print(f"{len(lines)} lines, {len(words)} words, {len(text)} characters")
+    print(f"{len(lines)} lines, {len(words)} words, {len(text)} chars")

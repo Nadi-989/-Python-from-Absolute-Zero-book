@@ -2,6 +2,8 @@
 4.7 Putting It All Together
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 # Restaurant bill splitter

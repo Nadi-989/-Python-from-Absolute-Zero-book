@@ -2,6 +2,8 @@
 6.8.3 BMI classifier
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 weight = float(input("Weight (kg): "))

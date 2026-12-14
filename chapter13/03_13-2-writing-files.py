@@ -6,12 +6,14 @@ Example from "Python from Absolute Zero".
 
 lines = ["Buy groceries", "Call the dentist", "Finish chapter 13"]
 
-with open("todo.txt", "w") as f:          # "w" = write (create or ERASE)
+# "w" = write (create or ERASE)
+with open("todo.txt", "w", encoding="utf-8") as f:
     for item in lines:
         f.write(item + "\n")
 
-with open("todo.txt", "a") as f:          # "a" = append (add to end)
+# "a" = append (add to end)
+with open("todo.txt", "a", encoding="utf-8") as f:
     f.write("Sleep well\n")
 
-with open("todo.txt") as f:
+with open("todo.txt", encoding="utf-8") as f:
     print(f.read())

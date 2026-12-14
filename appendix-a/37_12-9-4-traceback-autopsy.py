@@ -7,5 +7,5 @@ what the error looks like and how to read the traceback.
 """
 
 [1, 2, 3][5]        # IndexError: list index out of range
-"5" + 3             # TypeError: can only concatenate str (not "int") to str
+"5" + 3             # TypeError: can only concatenate str to str
 {"a": 1}["b"]       # KeyError: 'b'

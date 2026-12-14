@@ -2,6 +2,8 @@
 Example 1: Limited Retries
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 def login(correct_pin, max_attempts=3):

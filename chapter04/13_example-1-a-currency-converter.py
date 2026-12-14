@@ -2,9 +2,11 @@
 Example 1: A Currency Converter
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
-RATE = 1460          # dinars per dollar (CAPS = "please treat as constant")
+RATE = 1460          # dinars per dollar (CAPS = treat as constant)
 
 dollars = float(input("Amount in USD: "))
 dinars = dollars * RATE

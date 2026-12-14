@@ -2,6 +2,8 @@
 4.9.1 Temperature converter
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 celsius = float(input("Temperature in Celsius: "))

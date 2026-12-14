@@ -2,6 +2,8 @@
 4.5 Type Conversion — and the input() Trap
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 age_text = input("How old are you? ")   # "25"  (a string)

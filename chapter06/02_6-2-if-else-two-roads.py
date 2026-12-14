@@ -2,6 +2,8 @@
 6.2 if / else: Two Roads
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 password = input("Enter password: ")

@@ -2,6 +2,8 @@
 6.6 Worked Example: A Small Triage Program
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 print("=== Ticket Price Calculator ===")

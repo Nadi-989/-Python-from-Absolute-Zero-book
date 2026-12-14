@@ -6,5 +6,6 @@ Example from "Python from Absolute Zero".
 
 scores = {"ali": 85, "sara": 95, "omar": 78}
 
-for name, score in sorted(scores.items(), key=lambda kv: kv[1], reverse=True):
+ranked = sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
+for name, score in ranked:
     print(f"{name:<6} {score}")

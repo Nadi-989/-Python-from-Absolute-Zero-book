@@ -2,6 +2,8 @@
 Example 2: Validating Input with a while Loop
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 grade = int(input("Grade (0-100): "))

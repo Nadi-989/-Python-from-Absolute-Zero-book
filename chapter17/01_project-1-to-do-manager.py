@@ -1,7 +1,9 @@
 """Chapter 17: The Projects — Where Knowledge Becomes Skill
-My Version
+Project 1: A To-Do Manager That Remembers
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 import json
@@ -10,13 +12,13 @@ FILENAME = "tasks.json"
 
 def load_tasks():
     try:
-        with open(FILENAME) as f:
+        with open(FILENAME, encoding="utf-8") as f:
             return json.load(f)
     except FileNotFoundError:
         return []
 
 def save_tasks(tasks):
-    with open(FILENAME, "w") as f:
+    with open(FILENAME, "w", encoding="utf-8") as f:
         json.dump(tasks, f, indent=2)
 
 def show(tasks):

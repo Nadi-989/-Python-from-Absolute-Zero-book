@@ -2,6 +2,8 @@
 12.3 try / except: Catching Trouble
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 try:

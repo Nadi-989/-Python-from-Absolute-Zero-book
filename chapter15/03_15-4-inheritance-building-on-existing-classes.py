@@ -20,7 +20,7 @@ class Dog(Animal):
         print(f"{self.name} says: Woof!")
 
 class Fish(Animal):
-    pass                              # inherits everything, changes nothing
+    pass                              # inherits all, changes nothing
 
 animals = [Cat("Whiskers"), Dog("Rex"), Fish("Bubbles")]
 for a in animals:

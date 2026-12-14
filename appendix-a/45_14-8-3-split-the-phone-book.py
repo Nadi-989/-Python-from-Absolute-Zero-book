@@ -2,6 +2,8 @@
 14.8.3 Split the phone book
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 # main.py

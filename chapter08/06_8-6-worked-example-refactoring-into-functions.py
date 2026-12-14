@@ -2,6 +2,8 @@
 8.6 Worked Example: Refactoring into Functions
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 # BEFORE: one tangled script

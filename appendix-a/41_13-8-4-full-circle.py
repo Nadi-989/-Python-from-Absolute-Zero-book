@@ -14,7 +14,7 @@ def find(contacts, name):
 
 def delete(contacts, name):
     target = name.strip().lower()
-    for stored_name in list(contacts):      # list() so we can delete safely
+    for stored_name in list(contacts):      # list() = safe to delete
         if stored_name.lower() == target:
             del contacts[stored_name]
             return True

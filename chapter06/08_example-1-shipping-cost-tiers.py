@@ -2,6 +2,8 @@
 Example 1: Shipping Cost Tiers
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 weight = float(input("Package weight (kg): "))

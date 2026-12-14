@@ -2,6 +2,8 @@
 12.7 The Pattern You Will Use Forever: Ask Until Valid
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 def ask_int(prompt):

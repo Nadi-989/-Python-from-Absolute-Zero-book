@@ -2,12 +2,15 @@
 10.9.1 Phone book
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 contacts = {}
 
 while True:
-    command = input("\nadd / find / delete / list / quit: ").strip().lower()
+    menu = "\nadd / find / delete / list / quit: "
+    command = input(menu).strip().lower()
     if command == "add":
         name = input("Name: ").strip()
         contacts[name] = input("Number: ").strip()

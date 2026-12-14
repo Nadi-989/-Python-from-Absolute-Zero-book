@@ -9,4 +9,4 @@ def greet(name, time_of_day):
 
 greet("Fatima", "morning")
 greet("Hassan", "evening")
-greet(time_of_day="afternoon", name="Noor")   # keyword arguments: any order
+greet(time_of_day="afternoon", name="Noor")   # keywords: any order

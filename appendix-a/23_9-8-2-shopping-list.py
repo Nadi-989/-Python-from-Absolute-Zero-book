@@ -2,6 +2,8 @@
 9.8.2 Shopping list
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 items = []

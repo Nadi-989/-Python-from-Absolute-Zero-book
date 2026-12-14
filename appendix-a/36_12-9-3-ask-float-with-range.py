@@ -2,6 +2,8 @@
 12.9.3 ask_float with range
 
 Example from "Python from Absolute Zero".
+
+This example is INTERACTIVE: it calls input() and waits for you to type.
 """
 
 def ask_float(prompt, minimum, maximum):

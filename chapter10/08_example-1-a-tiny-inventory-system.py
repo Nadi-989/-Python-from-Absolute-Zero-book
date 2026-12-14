@@ -11,7 +11,8 @@ def sell(item, qty):
         stock[item] -= qty
         print(f"Sold {qty} {item}. Left: {stock[item]}")
     else:
-        print(f"Cannot sell {qty} {item} - only {stock.get(item, 0)} left!")
+        have = stock.get(item, 0)
+        print(f"Cannot sell {qty} {item} - only {have} left!")
 
 def restock(item, qty):
     stock[item] = stock.get(item, 0) + qty

@@ -1,5 +1,5 @@
 """Chapter 17: The Projects — Where Knowledge Becomes Skill
-My Version
+Project 3: An Expense Tracker with Reports
 
 Example from "Python from Absolute Zero".
 """
@@ -11,13 +11,13 @@ from collections import defaultdict
 FILENAME = "expenses.csv"
 
 def add_expense(category, amount):
-    with open(FILENAME, "a", newline="") as f:
+    with open(FILENAME, "a", newline="", encoding="utf-8") as f:
         csv.writer(f).writerow([date.today(), category, amount])
 
 def load_totals():
     totals = defaultdict(float)
     try:
-        with open(FILENAME, newline="") as f:
+        with open(FILENAME, newline="", encoding="utf-8") as f:
             for day, category, amount in csv.reader(f):
                 totals[category] += float(amount)
     except FileNotFoundError:
@@ -37,6 +37,8 @@ def report():
     print("-" * 32)
     print(f"{'TOTAL':<14}{grand:>10.2f}")
 
+# start the demo from an empty ledger
+open(FILENAME, "w", encoding="utf-8").close()
 add_expense("food", 12.50)
 add_expense("transport", 4.00)
 add_expense("food", 8.25)

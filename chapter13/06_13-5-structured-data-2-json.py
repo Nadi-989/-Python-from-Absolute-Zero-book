@@ -13,10 +13,10 @@ profile = {
     "settings": {"theme": "dark", "sound": True},
 }
 
-with open("profile.json", "w") as f:
+with open("profile.json", "w", encoding="utf-8") as f:
     json.dump(profile, f, indent=2)          # Python object -> file
 
-with open("profile.json") as f:
+with open("profile.json", encoding="utf-8") as f:
     loaded = json.load(f)                    # file -> Python object
 
 print(loaded["settings"]["theme"])
